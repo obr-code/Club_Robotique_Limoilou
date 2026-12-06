@@ -5,7 +5,7 @@
 #include <Arduino.h>
 #include "Servo.h"
 #if defined(__AVR_ATmega1280__)                                                \
-    || defined(__AVR_ATmega2560__) /* Only on the custom board */
+|| defined(__AVR_ATmega2560__) /* Only on the custom board */
 #include "CrcBuzz.h"
 #include "CrcNeo.h"
 
